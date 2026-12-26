@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>KINN — 構図ガイド × 感性フィルターカメラ</title>
-<meta name="description" content="KINN（キン）は、撮影中の画面に構図ガイドを重ねて表示できるiPhoneカメラアプリ。三分割・黄金比・黄金螺旋など18種のガイドと、ミニチュアやキラキラ、フィルムパックを含む20種の感性フィルター、15の構図レッスンで「なんとなく撮る」を「意図を持って撮る」に変える。" />
-<meta property="og:title" content="KINN — 構図ガイド × 感性フィルターカメラ" />
-<meta property="og:description" content="ガイドに合わせるだけで、構図が決まる。iPhoneカメラアプリ KINN。" />
+<title>FRAXENN - 線に合わせて撮る構図カメラ</title>
+<meta name="description" content="FRAXENN（フラクセン）は、画面に出る線に主役を合わせて撮る iPhone の構図カメラです。構図ガイド17種、フィルター20種、レッスン37本。" />
+<meta property="og:title" content="FRAXENN - 線に合わせて撮る構図カメラ" />
+<meta property="og:description" content="画面の線に合わせるだけで、置く位置が決まる。iPhone の構図カメラ FRAXENN。" />
 <meta property="og:type" content="website" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -48,11 +48,11 @@
   .hero { text-align: center; padding: 76px 0 60px; }
   .finder {
     position: relative; display: inline-block;
-    padding: 26px 40px; margin-bottom: 30px;
+    padding: 26px clamp(24px, 5vw, 40px); margin-bottom: 30px;
   }
   .finder .word {
     font-family: "Archivo", sans-serif; font-weight: 800;
-    font-size: clamp(58px, 13vw, 128px); letter-spacing: -4px; color: var(--brass); line-height: 1;
+    font-size: clamp(44px, 12vw, 116px); letter-spacing: -0.03em; color: var(--brass); line-height: 1;
   }
   .finder .c { position: absolute; width: 30px; height: 30px; }
   .finder .c::before, .finder .c::after { content: ""; position: absolute; background: var(--brass); border-radius: 2px; }
@@ -81,6 +81,7 @@
   .eyebrow { color: var(--brass); font-size: 12px; font-weight: 700; letter-spacing: 2px; }
   h2 { font-size: clamp(24px, 4.5vw, 32px); margin: 8px 0 14px; font-weight: 700; }
   h1.tagline { font-weight: 700; }
+  h1, h2, .sub { text-wrap: balance; word-break: auto-phrase; }
   .lead { color: var(--bone-dim); max-width: 640px; }
 
   .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 34px; }
@@ -109,7 +110,7 @@
 
 <header>
   <div class="wrap nav">
-    <span class="brand">KINN</span>
+    <span class="brand">FRAXENN</span>
     <a class="plain" href="./privacy-policy.html">プライバシーポリシー</a>
   </div>
 </header>
@@ -120,29 +121,29 @@
   <div class="hero">
     <div class="finder">
       <span class="c tl"></span><span class="c tr"></span><span class="c bl"></span><span class="c br"></span>
-      <div class="word">KINN</div>
+      <div class="word">FRAXENN</div>
     </div>
-    <h1 class="tagline">ガイドに合わせるだけで、構図が決まる。</h1>
-    <p class="sub">構図ガイド18種 × 感性フィルター20種。「なんとなく撮る」を「意図を持って撮る」に変える iPhone カメラアプリ。</p>
+    <h1 class="tagline">線に合わせるだけで、置く位置が決まる。</h1>
+    <p class="sub">画面に出る線に、主役を合わせて撮る iPhone の構図カメラです。</p>
     <span class="badge">近日 App Store 公開</span>
 
     <div class="shots">
-      <img src="./assets/thirds-good.jpg" alt="三分割ガイドの作例" loading="lazy" />
-      <img src="./assets/goldenSpiral-good.jpg" alt="黄金螺旋ガイドの作例" loading="lazy" />
-      <img src="./assets/radial-good.jpg" alt="放射ガイドの作例" loading="lazy" />
-      <img src="./assets/symmetry-good.jpg" alt="シンメトリーガイドの作例" loading="lazy" />
+      <img src="./assets/thirds-good.jpg" alt="三分割の作例" loading="lazy" />
+      <img src="./assets/goldenSpiral-good.jpg" alt="黄金らせんの作例" loading="lazy" />
+      <img src="./assets/radial-good.jpg" alt="放射の作例" loading="lazy" />
+      <img src="./assets/symmetry-good.jpg" alt="シンメトリーの作例" loading="lazy" />
     </div>
   </div>
 
   <!-- ガイド -->
   <section id="guides">
     <p class="eyebrow">COMPOSITION GUIDES</p>
-    <h2>撮る前に、構図が決まる。</h2>
-    <p class="lead">三分割・黄金比・黄金螺旋・対角線・シンメトリーなど、写真の構図ガイドをプレビューに重ねて表示。ガイドは画面に重なるだけで、保存される写真には写り込みません。</p>
+    <h2>どこに置けばいいか、線でわかる。</h2>
+    <p class="lead">カメラの画面に構図の線を重ねて出します。どこに何を置けばいいか、短いヒントも出ます。線は写真に写りません。</p>
     <div class="grid3">
-      <div class="card"><span class="n">18種</span><h3>構図ガイド</h3><p>三分割・黄金比・黄金螺旋・対角線・シンメトリー・中央一点・黄金三角・放射・格子・アーマチュア・額縁ほか。</p></div>
-      <div class="card"><span class="n">3種</span><h3>シーン別プリセット</h3><p>俯瞰フード・主役配置・三角配置。被写体を置くゾーンをそのまま案内。</p></div>
-      <div class="card"><span class="n">3比率</span><h3>SNSクロップ</h3><p>1:1・4:5・9:16。枠外を暗く表示し、その比率で切り抜いて保存。</p></div>
+      <div class="card"><span class="n">17種</span><h3>構図ガイド</h3><p>三分割、中央一点、シンメトリー、対角線、格子、額縁、黄金比、黄金らせんなど。</p></div>
+      <div class="card"><span class="n">5種</span><h3>撮りたい物から選ぶ</h3><p>「料理」はお皿を丸に、「人物」は目を横線に。何を撮るかで選べる構図もあります。</p></div>
+      <div class="card"><span class="n">4種</span><h3>縦横比</h3><p>3:4、投稿向けの 4:5、正方形の 1:1、ストーリー向けの 9:16。枠の中に見えている範囲を保存します。</p></div>
     </div>
   </section>
 
@@ -150,29 +151,26 @@
   <section id="filters">
     <p class="eyebrow">FILTERS</p>
     <h2>撮る前に、仕上がりが見える。</h2>
-    <p class="lead">20種の感性フィルターを撮影前にライブでプレビュー。見たままが保存されます。CineStill風の光漏れ・粒状感を足すフィルムパックや、世界をジオラマにする「ミニチュア」、夜景の光に光条を伸ばす「キラキラ」は、ぼかしの量や光条の本数・角度まで自分で調整できます。</p>
+    <p class="lead">写真用のフィルターは20種。見え方を確かめてから撮れて、強さも変えられます。撮ったあとにかけることもできます。</p>
     <div class="grid3">
-      <div class="card"><span class="n">10色</span><h3>カラーグレーディング</h3><p>フィルム・サンセット・ブルーアワー・ビビッド・モノクローム・シネマ・サクラほか。</p></div>
-      <div class="card"><span class="n">質感</span><h3>光漏れ・粒状感・Y2K</h3><p>ハレーション・グレイン・ライトリーク・グロー・デジカム。フィルムと2000年代の空気を1タップで。</p></div>
-      <div class="card"><span class="n">ミニチュア</span><h3>ティルトシフト</h3><p>ピントの帯だけを残して周りをぼかし、街や料理をジオラマのように。</p></div>
-      <div class="card"><span class="n">キラキラ</span><h3>クロスフィルター</h3><p>夜景やイルミの点光源から光の筋を。光条の本数（4/6/8）と角度も調整。</p></div>
-      <div class="card"><span class="n">レンズ</span><h3>魚眼・ズームブラー</h3><p>Y2Kな歪みとスピード感の放射ぼかし。ヴィネットで締めも。</p></div>
-      <div class="card"><span class="n">Live</span><h3>ライブプレビュー</h3><p>強度スライダーで微調整。撮った瞬間に見たまま焼き込み。</p></div>
+      <div class="card"><span class="n">10種</span><h3>色</h3><p>フィルム、サンセット、ブルーアワー、ビビッド、モノクローム、シネマ、サクラなど。</p></div>
+      <div class="card"><span class="n">5種</span><h3>質感</h3><p>ハレーション、グレイン、ライトリーク、グロー、デジカメ。</p></div>
+      <div class="card"><span class="n">5種</span><h3>レンズ</h3><p>ミニチュア、キラキラ、魚眼、ズームブラー、ヴィネット。</p></div>
     </div>
   </section>
 
   <!-- レッスン -->
   <section id="lessons">
     <p class="eyebrow">LESSONS</p>
-    <h2>なぜ良くなるかまで、わかる。</h2>
-    <p class="lead">15の構図レッスンは、「ダメな例 → 良い例」の作例つき。同じ場面の撮り方の違いを見比べて、そのまま「このガイドで撮る」から撮影へ。</p>
+    <h2>どこが違うか、見比べて学ぶ。</h2>
+    <p class="lead">レッスンは37本。構図の17本は、惜しい例と良い例を見比べて、どこが違うかを確かめられます。フィルターの20本は、合う場面と撮るときのコツがわかります。読んだら、同じ構図やフィルターでそのまま撮れます。</p>
     <div class="ba">
       <figure>
-        <img src="./assets/thirds-bad.jpg" alt="ダメな例（中央ベタ置き）" loading="lazy" />
-        <figcaption class="cap-bad">✕ ダメな例</figcaption>
+        <img src="./assets/thirds-bad.jpg" alt="惜しい例（主役がまんなか）" loading="lazy" />
+        <figcaption class="cap-bad">✕ 惜しい例</figcaption>
       </figure>
       <figure>
-        <img src="./assets/thirds-good.jpg" alt="良い例（三分割の交点に配置）" loading="lazy" />
+        <img src="./assets/thirds-good.jpg" alt="良い例（主役を線が交わる所に置いた）" loading="lazy" />
         <figcaption class="cap-good">◎ 良い例</figcaption>
       </figure>
     </div>
@@ -181,10 +179,10 @@
   <!-- プライバシー -->
   <section id="privacy">
     <p class="eyebrow">PRIVACY</p>
-    <h2>すべて、端末の中で。</h2>
+    <h2>写真を、外へ送りません。</h2>
     <div class="privacy-note">
       <span class="dot"></span>
-      <p class="lead" style="margin:0">アカウント登録なし。分析トラッキングなし。広告なし。撮影した写真も設定も、あなたの端末の中だけで完結します。<br /><a href="./privacy-policy.html">プライバシーポリシーを読む →</a></p>
+      <p class="lead" style="margin:0">アカウント登録も広告もありません。FRAXENN が写真や位置情報を開発者や第三者に送ることはありません。<br /><a href="./privacy-policy.html">プライバシーポリシーを読む →</a></p>
     </div>
   </section>
 
@@ -196,7 +194,8 @@
       <a href="./privacy-policy.html">プライバシーポリシー</a>
       <a href="mailto:seinodigital.com@gmail.com">お問い合わせ</a>
     </div>
-    <div>© 2026 KINN. 「金＝黄金比」から生まれた構図カメラ。</div>
+    <div>作例の写真には、AI で生成した画像を使っています。</div>
+    <div>© 2026 FRAXENN</div>
   </div>
 </footer>
 
